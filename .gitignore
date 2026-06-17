@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Conda
+conda-meta/
+
+# Data — dataset not tracked in git
+CHS2406_Coursework2_Data_Repository/
+data/
+datasets/
+
+# Trained model checkpoints
+*.keras
+*.h5
+*.pb
+saved_model/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
