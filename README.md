@@ -34,7 +34,9 @@ who-handwashing-stage-classifier/
 
 ## 🧪 Dataset
 
-The dataset consists of images organised into **8 class folders**, one per WHO handwashing stage:
+The dataset was **collaboratively collected by students in the module**. Each student submitted their own images performing each of the 8 WHO handwashing stages, resulting in a diverse, real-world dataset with variation in lighting, hand size, skin tone, camera angle, and background.
+
+The dataset is organised into **8 class folders**, one per WHO handwashing stage:
 
 | Stage | Description |
 |-------|-------------|
@@ -49,11 +51,7 @@ The dataset consists of images organised into **8 class folders**, one per WHO h
 
 > **Note:** Images in unsupported formats (HEIC/HEIF) were automatically excluded during loading. Only JPG, JPEG, and PNG files were used.
 
-The dataset path used during development:
-```
-/Users/omareissa/Desktop/Data Driven Ai/CHS2406_Coursework2_Data_Repository
-```
-Update `DATASET_PATH` in the notebook to point to your local copy of the dataset.
+> ⚠️ **The dataset is not included in this repository.** It is a private class dataset and cannot be redistributed. Update `DATASET_PATH` in the notebook (Section 2) to point to your local copy before running.
 
 ---
 
